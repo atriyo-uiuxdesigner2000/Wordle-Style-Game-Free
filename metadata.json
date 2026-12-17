@@ -1,0 +1,6 @@
+{
+  "name": "LexiGrid — Daily & Unlimited Word Puzzle",
+  "description": "Play LexiGrid, a calm daily and unlimited 4, 5, and 6-letter word puzzle with free archive access, colorblind mode, and zero-login streak backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
